@@ -1,0 +1,22 @@
+{
+  "name": "test-bot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@slack/bolt": "^4.4.0",
+    "dotenv": "^17.2.2",
+    "grok-sdk": "^0.0.1-security",
+    "groq": "^4.10.1",
+    "groq-sdk": "^0.32.0",
+    "node-fetch": "^3.3.2",
+    "openai": "^5.23.1"
+  }
+}
